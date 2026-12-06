@@ -170,6 +170,11 @@ python3 scripts/validate.py --live   # OAuth metadata and MCP 401 on wapliss.com
 
 **Who can read my messages?** Only you, through your own Wapliss account. Content that Copilot reads is processed by Microsoft 365 Copilot under your organization's terms. See the [privacy policy](https://wapliss.com/privacy-policy).
 
+**Which server URL should I use?** `https://wapliss.com/mcp/v1` is the recommended URL for new
+MCP clients (fixed English tool definitions). `https://wapliss.com/mcp` is the same server, with the same 16
+tools and the same OAuth sign-in; it stays available for connectors that already use it, such as the Claude
+and ChatGPT plugins.
+
 **What does it cost?** Wapliss has a free plan (1 number, 3 chats, the last 7 days and 50 assistant reads per day). Wapliss Pro costs US$ 7 per month or US$ 70 per year; see [Plans](#plans). A Microsoft 365 Copilot license is billed by Microsoft.
 
 **Provisioning fails at the sign-in step.** Use Agents Toolkit 6.12.0 or later; the Teams Developer Portal does not support dynamic client registration yet.
@@ -187,6 +192,7 @@ the same 16 tools, voice-note transcripts and photo descriptions.
 | DeepSeek | DeepSeek Harness (dsh) | dsh bundle | [github.com/proteuscrypto/wapliss-for-deepseek](https://github.com/proteuscrypto/wapliss-for-deepseek) | [Guide](https://wapliss.com/en/deepseek) |
 | GitHub Copilot | VS Code, Copilot CLI, Copilot app | Agent Plugins 1.0 | [github.com/proteuscrypto/wapliss-for-copilot](https://github.com/proteuscrypto/wapliss-for-copilot) | [Guide](https://wapliss.com/en/copilot) |
 | Grok | Grok Build, grok.com connectors, xAI API | Grok Build plugin / custom MCP connector | [github.com/proteuscrypto/wapliss-for-grok](https://github.com/proteuscrypto/wapliss-for-grok) | [Guide](https://wapliss.com/en/grok) |
+| Perplexity | Perplexity web, desktop and mobile, Perplexity Computer | Custom plugin / custom remote connector | [github.com/proteuscrypto/wapliss-for-perplexity](https://github.com/proteuscrypto/wapliss-for-perplexity) | [Guide](https://wapliss.com/en/perplexity) |
 | **Microsoft 365 Copilot** | Microsoft 365 Copilot (work accounts), Teams, Outlook | Declarative agent with a remote MCP action | this repository | [Guide](https://wapliss.com/en/whatsapp-mcp) |
 | Any MCP client | Clients with remote MCP (Streamable HTTP) | OAuth 2.1, or a personal API key | [wapliss.com/en/whatsapp-mcp](https://wapliss.com/en/whatsapp-mcp) | [Guide](https://wapliss.com/en/whatsapp-mcp) |
 
