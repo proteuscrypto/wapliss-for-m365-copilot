@@ -91,11 +91,11 @@ assistant asks for confirmation. A successful send means the message was
 | | Free | Pro |
 | --- | --- | --- |
 | Price | US$ 0, no credit card | US$ 7 per month or US$ 70 per year |
-| WhatsApp numbers | 1 | 1 included; extra numbers US$ 5 per month each |
+| WhatsApp numbers | 1 | 1 included; extra numbers US$ 5 per month or US$ 50 per year each |
 | Chats the assistant can read | 3 (pinned or most recent) | All |
 | Message history | Last 7 days | Full |
 | Assistant reads per day | 50 | No daily cap (60 calls per minute) |
-| Messages sent per day | 100 | 2,000 per number |
+| Messages sent per day | 100, to up to 3 contacts | 2,000 per number |
 | Voice-note transcripts | 100 per day | 500 per day |
 | Photo descriptions | 5 per day | 300 per day |
 | Photo, document and voice-note files | Text only | Included, with the full image for the assistant |
