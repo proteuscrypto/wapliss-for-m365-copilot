@@ -24,6 +24,11 @@
   <a href="#faq">FAQ</a>
 </p>
 
+
+<!-- SEO-2 guide -->
+> **📘 Step-by-step guide:** [WhatsApp MCP server (English)](https://wapliss.com/en/whatsapp-mcp?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-m365-copilot) · [Guía paso a paso en español](https://wapliss.com/whatsapp-mcp?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-m365-copilot)  
+> **More:** [Pricing (free plan)](https://wapliss.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-m365-copilot) · [Security & privacy](https://wapliss.com/en/security?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-m365-copilot) · [All assistants](https://wapliss.com/en/whatsapp-mcp?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-m365-copilot) · [Precios](https://wapliss.com/precios?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-m365-copilot) · [Seguridad](https://wapliss.com/seguridad?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-m365-copilot)
+
 ---
 
 ## What is Wapliss?
@@ -108,16 +113,25 @@ python3 scripts/validate.py --live   # OAuth metadata and MCP 401 on wapliss.com
 Wapliss works the same way in every assistant: one account, one linked phone,
 the same 16 tools.
 
-| Assistant | Where it works | Format | Get it |
-| --- | --- | --- | --- |
-| Claude | Claude.ai, Claude Desktop, Claude Code | Custom connector / Claude plugin | [github.com/proteuscrypto/wapliss-whatsapp-for-claude](https://github.com/proteuscrypto/wapliss-whatsapp-for-claude) |
-| ChatGPT | ChatGPT web and desktop | ChatGPT plugin (Agent Plugins) / custom MCP connector | [github.com/proteuscrypto/wapliss-for-chatgpt](https://github.com/proteuscrypto/wapliss-for-chatgpt) |
-| Gemini | Gemini app, Gemini CLI, Antigravity | Connected app, Gemini CLI extension, Antigravity plugin | [github.com/proteuscrypto/wapliss-for-gemini](https://github.com/proteuscrypto/wapliss-for-gemini) |
-| DeepSeek | DeepSeek Harness (dsh) | dsh bundle | [github.com/proteuscrypto/wapliss-for-deepseek](https://github.com/proteuscrypto/wapliss-for-deepseek) |
-| GitHub Copilot | VS Code, Copilot CLI, Copilot app | Agent Plugins 1.0 | [github.com/proteuscrypto/wapliss-for-copilot](https://github.com/proteuscrypto/wapliss-for-copilot) |
-| Grok | Grok Build, grok.com connectors, xAI API | Grok Build plugin / custom MCP connector | [github.com/proteuscrypto/wapliss-for-grok](https://github.com/proteuscrypto/wapliss-for-grok) |
-| **Microsoft 365 Copilot** | Microsoft 365 Copilot (work accounts), Teams, Outlook | Declarative agent with a remote MCP action | this repository |
-| Any MCP client | Clients with remote MCP (Streamable HTTP) | OAuth 2.1, or a personal API key | [wapliss.com/integrations#mcp](https://wapliss.com/integrations#mcp) |
+| Assistant | Where it works | Format | Get it | Guide |
+| --- | --- | --- | --- | --- |
+| Claude | Claude.ai, Claude Desktop, Claude Code | Custom connector / Claude plugin | [github.com/proteuscrypto/wapliss-whatsapp-for-claude](https://github.com/proteuscrypto/wapliss-whatsapp-for-claude) | [EN](https://wapliss.com/en/claude) · [ES](https://wapliss.com/claude) |
+| ChatGPT | ChatGPT web and desktop | ChatGPT plugin (Agent Plugins) / custom MCP connector | [github.com/proteuscrypto/wapliss-for-chatgpt](https://github.com/proteuscrypto/wapliss-for-chatgpt) | [EN](https://wapliss.com/en/chatgpt) · [ES](https://wapliss.com/chatgpt) |
+| Gemini | Gemini app, Gemini CLI, Antigravity | Connected app, Gemini CLI extension, Antigravity plugin | [github.com/proteuscrypto/wapliss-for-gemini](https://github.com/proteuscrypto/wapliss-for-gemini) | [EN](https://wapliss.com/en/gemini) · [ES](https://wapliss.com/gemini) |
+| DeepSeek | DeepSeek Harness (dsh) | dsh bundle | [github.com/proteuscrypto/wapliss-for-deepseek](https://github.com/proteuscrypto/wapliss-for-deepseek) | [EN](https://wapliss.com/en/deepseek) · [ES](https://wapliss.com/deepseek) |
+| GitHub Copilot | VS Code, Copilot CLI, Copilot app | Agent Plugins 1.0 | [github.com/proteuscrypto/wapliss-for-copilot](https://github.com/proteuscrypto/wapliss-for-copilot) | [EN](https://wapliss.com/en/copilot) · [ES](https://wapliss.com/copilot) |
+| Grok | Grok Build, grok.com connectors, xAI API | Grok Build plugin / custom MCP connector | [github.com/proteuscrypto/wapliss-for-grok](https://github.com/proteuscrypto/wapliss-for-grok) | [EN](https://wapliss.com/en/grok) · [ES](https://wapliss.com/grok) |
+| **Microsoft 365 Copilot** | Microsoft 365 Copilot (work accounts), Teams, Outlook | Declarative agent with a remote MCP action | this repository | [EN](https://wapliss.com/en/whatsapp-mcp) · [ES](https://wapliss.com/whatsapp-mcp) |
+| Any MCP client | Clients with remote MCP (Streamable HTTP) | OAuth 2.1, or a personal API key | [wapliss.com/en/whatsapp-mcp](https://wapliss.com/en/whatsapp-mcp) | [EN](https://wapliss.com/en/whatsapp-mcp) · [ES](https://wapliss.com/whatsapp-mcp) |
+
+## Español
+
+**Wapliss WhatsApp para Microsoft 365 Copilot**: un agente declarativo que conecta tu propio WhatsApp a Microsoft 365 Copilot (cuentas de trabajo, Teams y Outlook) mediante el servidor MCP remoto de Wapliss. Lee y resume chats y grupos, y envía mensajes siempre con tu confirmación.
+
+Cómo empezar: crea tu cuenta gratis en [wapliss.com](https://wapliss.com/?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-m365-copilot), vincula tu teléfono con un código QR y sigue los pasos de instalación de arriba.
+
+<!-- SEO-2 es -->
+Más información: [guía del servidor MCP de WhatsApp](https://wapliss.com/whatsapp-mcp?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-m365-copilot) · [precios y plan gratis](https://wapliss.com/precios?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-m365-copilot) · [seguridad y privacidad](https://wapliss.com/seguridad?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-m365-copilot) · [otros asistentes](https://wapliss.com/integraciones?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-m365-copilot).
 
 ## License
 
