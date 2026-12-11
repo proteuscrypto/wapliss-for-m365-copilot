@@ -31,6 +31,12 @@
 
 ---
 
+## Wapliss for Microsoft 365 Copilot | Wapliss para Microsoft 365 Copilot
+
+**English:** Connect your WhatsApp account to a Microsoft 365 Copilot declarative agent through Wapliss and its hosted MCP server. Read chats and send messages or supported media with confirmation. A Microsoft 365 Copilot license is required; Wapliss has a free plan. Start with the [setup guide](https://wapliss.com/en/whatsapp-mcp?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-m365-copilot).
+
+**Español:** Conecta tu cuenta de WhatsApp con un agente declarativo de Microsoft 365 Copilot usando el servidor MCP alojado de Wapliss. Consulta chats y envía mensajes o archivos compatibles con confirmación. Se requiere una licencia de Microsoft 365 Copilot; Wapliss ofrece un plan gratuito. Consulta la [guía de configuración](https://wapliss.com/en/whatsapp-mcp?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-m365-copilot).
+
 ## What is Wapliss?
 
 [Wapliss](https://wapliss.com/), by [NetDigitalTech LLC](https://netdigitaltech.com/), is a WhatsApp gateway for AI assistants. You link your WhatsApp number once with a QR code, authorize your assistant, and the assistant can read your chats and groups and send WhatsApp messages for you through a standard [Model Context Protocol](https://modelcontextprotocol.io/) (MCP) server. A free plan is available, with no credit card required.
