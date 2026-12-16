@@ -29,6 +29,8 @@
 > **📘 Step-by-step guide:** [WhatsApp MCP server (English)](https://wapliss.com/en/whatsapp-mcp?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-m365-copilot)  
 > **More:** [Pricing (free plan)](https://wapliss.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-m365-copilot) · [Security & privacy](https://wapliss.com/en/security?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-m365-copilot) · [All assistants](https://wapliss.com/en/whatsapp-mcp?utm_source=github&utm_medium=readme&utm_campaign=wapliss-for-m365-copilot)
 
+> **Main repository:** [proteuscrypto/wapliss](https://github.com/proteuscrypto/wapliss): every assistant, the full tool list, plans and FAQ. Also listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.proteuscrypto/wapliss) as `io.github.proteuscrypto/wapliss`.
+
 ---
 
 ## What is Wapliss?
