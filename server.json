@@ -1,19 +1,21 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.proteuscrypto/wapliss",
-  "title": "Wapliss WhatsApp",
-  "description": "Read, summarize and send your own WhatsApp messages from AI assistants (OAuth 2.1).",
-  "version": "1.0.0",
-  "websiteUrl": "https://wapliss.com/integrations",
+  "title": "Wapliss: Hosted WhatsApp MCP",
+  "description": "Hosted WhatsApp MCP, no install: read, summarize and send WhatsApp from Claude, ChatGPT, Gemini",
+  "version": "1.1.0",
+  "websiteUrl": "https://wapliss.com",
   "repository": {
-    "url": "https://github.com/proteuscrypto/wapliss-for-m365-copilot",
+    "url": "https://github.com/proteuscrypto/wapliss",
     "source": "github"
   },
   "icons": [
     {
       "src": "https://wapliss.com/icon-512.png",
       "mimeType": "image/png",
-      "sizes": ["512x512"]
+      "sizes": [
+        "512x512"
+      ]
     }
   ],
   "remotes": [

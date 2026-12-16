@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0 (2026-12-16)
+
+- MCP Registry entry: points to the central repository (https://github.com/proteuscrypto/wapliss), clearer title and description (hosted, no install; Claude, ChatGPT, Gemini), website https://wapliss.com.
+
 ## 1.0.0 — 2026-11-11
 
 - First release: Microsoft 365 Copilot declarative agent (v1.9) with a remote MCP server action (plugin manifest v2.4, `RemoteMCPServer`) pointing to `https://wapliss.com/mcp/v1`.
