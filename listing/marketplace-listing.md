@@ -22,7 +22,7 @@ Ready-to-paste values for Partner Center → **Apps and agents for Microsoft 365
 | Keywords (max 3) | WhatsApp; MCP; messaging |
 | Legal | Terms: https://wapliss.com/terms-of-service · Privacy: https://wapliss.com/privacy-policy |
 | Support URL | https://wapliss.com/integrations#m365-copilot |
-| Help URL | https://github.com/proteuscrypto/wapliss-for-m365-copilot#readme |
+| Help URL | https://github.com/wapliss/wapliss-for-m365-copilot#readme |
 | Support email | commerce@netdigitaltech.com |
 
 ## Listing (English)

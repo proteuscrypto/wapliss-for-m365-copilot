@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased (2026-12-16)
+
+- Repository moved to the [wapliss](https://github.com/wapliss) organization. The MCP Registry entry is now published as `io.github.wapliss/wapliss`; the old `io.github.proteuscrypto/wapliss` entry is deprecated.
+
 ## 1.1.0 (2026-12-16)
 
 - MCP Registry entry: points to the central repository (https://github.com/proteuscrypto/wapliss), clearer title and description (hosted, no install; Claude, ChatGPT, Gemini), website https://wapliss.com.

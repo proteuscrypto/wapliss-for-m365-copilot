@@ -1,7 +1,7 @@
 name: Publish to the MCP Registry
 
 # Publishes server.json (remote server https://wapliss.com/mcp/v1) to registry.modelcontextprotocol.io
-# under io.github.proteuscrypto/*. Run it manually after changing server.json (bump "version").
+# under io.github.wapliss/*. Run it manually after changing server.json (bump "version").
 on:
   workflow_dispatch:
 
@@ -48,4 +48,4 @@ jobs:
         run: ./mcp-publisher publish
 
       - name: Show the published entry
-        run: curl -s "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.proteuscrypto/wapliss" | head -c 2000
+        run: curl -s "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.wapliss/wapliss" | head -c 2000

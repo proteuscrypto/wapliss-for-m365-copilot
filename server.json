@@ -1,12 +1,12 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.proteuscrypto/wapliss",
+  "name": "io.github.wapliss/wapliss",
   "title": "Wapliss: Hosted WhatsApp MCP",
   "description": "Hosted WhatsApp MCP, no install: read, summarize and send WhatsApp from Claude, ChatGPT, Gemini",
   "version": "1.1.0",
   "websiteUrl": "https://wapliss.com",
   "repository": {
-    "url": "https://github.com/proteuscrypto/wapliss",
+    "url": "https://github.com/wapliss/wapliss",
     "source": "github"
   },
   "icons": [
